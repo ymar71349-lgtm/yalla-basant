@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>يلا يا بسنت ذاكري ألماني</title>
+<meta name="claude:search" content="تطبيق مؤقت مذاكرة بنظام بومودورو للغة الألمانية مع رسائل تشجيع بالعامية المصرية ومنبه يقول اصحي يا حلوفة. ألوان وردية ودائرة عد تنازلي، مع كلمة ألمانية يومية. شبيه بتطبيقات Pomodoro.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff1f5;--card:#ffffff;--tx:#3b1830;--mut:#8a6578;--pk:#e8508a;--pk2:#ffd3e3;--gr:#2fa37a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1d0f19;--card:#2b1624;--tx:#ffe9f2;--mut:#c79bb2;--pk:#ff6fa5;--pk2:#4a2038;--gr:#5fd4a6;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1d0f19;--card:#2b1624;--tx:#ffe9f2;--mut:#c79bb2;--pk:#ff6fa5;--pk2:#4a2038;--gr:#5fd4a6;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:'Cairo',Tahoma,sans-serif;display:flex;justify-content:center;padding:16px}
+main{width:100%;max-width:440px}
+h1{font-size:1.5rem;text-align:center;margin:8px 0 2px;font-weight:900}
+.sub{text-align:center;color:var(--mut);margin:0 0 14px}
+.card{background:var(--card);border-radius:22px;padding:18px;margin-bottom:14px;box-shadow:0 4px 18px rgba(232,80,138,.15)}
+.tabs{display:flex;gap:8px;justify-content:center;margin-bottom:10px}
+.tab,button{font-family:inherit;border:0;border-radius:14px;padding:10px 16px;font-size:1rem;font-weight:700;cursor:pointer;background:var(--pk2);color:var(--tx)}
+.tab.on,button.main{background:var(--pk);color:#fff}
+.ring{position:relative;width:240px;height:240px;margin:6px auto}
+.ring svg{transform:rotate(-90deg)}
+.time{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:3rem;font-weight:900;direction:ltr}
+.row{display:flex;gap:8px;justify-content:center;margin-top:10px;flex-wrap:wrap}
+.msg{text-align:center;font-weight:700;min-height:3em;margin:12px 0 0}
+.stat{text-align:center;color:var(--mut);margin-top:6px}
+input[type=time],input[type=number]{font-family:inherit;font-size:1.4rem;padding:8px 12px;border-radius:12px;border:2px solid var(--pk2);background:var(--bg);color:var(--tx);direction:ltr}
+.de{font-size:1.3rem;font-weight:900;text-align:center;direction:ltr}
+#ring{position:fixed;inset:0;background:var(--pk);color:#fff;display:none;flex-direction:column;align-items:center;justify-content:center;gap:20px;z-index:9;text-align:center;padding:20px}
+#ring h2{font-size:2.6rem;margin:0;animation:sh .4s infinite alternate}
+#ring button{background:#fff;color:var(--pk);font-size:1.3rem;padding:14px 30px}
+@keyframes sh{from{transform:rotate(-5deg) scale(1)}to{transform:rotate(5deg) scale(1.1)}}
+main{position:relative;z-index:1}
+:root{--bg:#fbf4f1;--card:#fffdfb;--tx:#4a3340;--mut:#8f7885;--pk:#c9567f;--pk2:#f6e1e9}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a1419;--card:#241c22;--tx:#f0e4ea;--mut:#b9a3ae;--pk:#e58aae;--pk2:#3a2a34}button.main,.tab.on,.b.me,#ring button{color:#2a1320}#ring{color:#2a1320}}
+body{line-height:1.7}
+.card{border:1px solid var(--pk2);box-shadow:0 2px 12px rgba(120,70,90,.08)}
+h1{background:linear-gradient(90deg,var(--pk),#9a80d0);-webkit-background-clip:text;background-clip:text;color:transparent}
+#arc{transition:stroke-dashoffset 1s linear}
+button{transition:transform .15s,opacity .15s}button:hover{opacity:.9}button:active{transform:scale(.96)}
+button:focus-visible,input:focus-visible{outline:3px solid var(--pk);outline-offset:2px}
+.f{opacity:.28}
+#moaz{background:var(--pk2);color:var(--tx);animation:none}
+#ring h2{animation-duration:.9s}
+@media(prefers-reduced-motion:reduce){.f{display:none}*{animation:none!important;transition:none!important}}
+:root{--glass:rgba(255,255,255,.55);--gb:rgba(255,255,255,.75)}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(42% 34% at 12% 8%,rgba(243,181,207,.75),transparent 70%),radial-gradient(46% 38% at 92% 32%,rgba(185,167,238,.65),transparent 70%),radial-gradient(52% 40% at 30% 96%,rgba(247,211,168,.7),transparent 70%)}
+.card,.bx,#moaz{background:var(--glass);-webkit-backdrop-filter:blur(22px) saturate(140%);backdrop-filter:blur(22px) saturate(140%);border:1px solid var(--gb);border-radius:28px;box-shadow:0 10px 34px rgba(90,50,80,.12),inset 0 1px 0 rgba(255,255,255,.55)}
+.bx{border-radius:28px 28px 0 0}
+#moaz{border-radius:20px}
+.tab,button{border-radius:16px;background:rgba(255,255,255,.5);border:1px solid var(--gb);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+button.main,.tab.on{border-color:transparent}
+input[type=time],input[type=number]{border-radius:16px;border:1px solid var(--gb);background:rgba(255,255,255,.5)}
+.b{border-radius:20px}
+.ph{border-bottom:1px solid var(--gb)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--glass:rgba(48,32,44,.55);--gb:rgba(255,255,255,.14)}body::before{background:radial-gradient(42% 34% at 12% 8%,rgba(150,60,110,.45),transparent 70%),radial-gradient(46% 38% at 92% 32%,rgba(90,70,170,.4),transparent 70%),radial-gradient(52% 40% at 30% 96%,rgba(150,100,60,.3),transparent 70%)}.tab,button{background:rgba(255,255,255,.1)}input[type=time],input[type=number]{background:rgba(255,255,255,.08)}}
+#fl{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.f{position:absolute;bottom:-40px;animation:up linear forwards;opacity:.5}
+@keyframes up{to{transform:translateY(-115vh) rotate(40deg);opacity:0}}
+h1{background:linear-gradient(90deg,var(--pk),#b06cf0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.card{border:2px solid var(--pk2)}
+#moaz{display:none;text-align:center;font-weight:900;font-size:1.2rem;background:linear-gradient(90deg,#ffb3d1,#d9b3ff);color:#4a1030;border-radius:16px;padding:12px;margin-top:12px;animation:pu 1.2s infinite alternate}
+@keyframes pu{from{transform:scale(1)}to{transform:scale(1.04)}}
+#bud{position:fixed;inset:0;background:rgba(0,0,0,.45);display:none;align-items:flex-end;justify-content:center;z-index:8}
+.bx{background:var(--card);width:100%;max-width:440px;border-radius:24px 24px 0 0;padding:14px;max-height:85vh;display:flex;flex-direction:column}
+.bh{display:flex;justify-content:space-between;align-items:center;font-weight:900;margin-bottom:8px}
+#chat{overflow-y:auto;flex:1;display:flex;flex-direction:column;gap:8px;min-height:180px}
+.b{padding:10px 14px;border-radius:16px;max-width:85%;font-weight:700}
+.b.ai{background:var(--pk2);align-self:flex-start}
+.b.me{background:var(--pk);color:#fff;align-self:flex-end}
+.b.de{direction:ltr;text-align:left;cursor:pointer;border:2px dashed var(--pk)}
+.ph{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 0;border-bottom:1px dashed var(--pk2)}
+.ph .g{direction:ltr;font-weight:900}.ph small{color:var(--mut);display:block}
+.ph button{padding:8px 12px}
+</style>
+</head>
+<body>
+<div id="fl"></div><main>
+<h1>يلا يا بسنت ذاكري ألماني 🇩🇪</h1>
+<p class="sub">ساعة ذاكرتها النهاردة تفرق بكرة!</p>
+<div class="tabs"><button class="tab on" id="nS">⏱️ المذاكرة</button><button class="tab" id="nP">🗣️ جمل ألمانية</button></div>
+<div id="vS">
+
+<section class="card">
+  <div class="tabs">
+    <button class="tab on" id="tStudy">مذاكرة</button>
+    <button class="tab" id="tBreak">راحة</button>
+  </div>
+  <div class="ring">
+    <svg width="240" height="240" viewBox="0 0 240 240">
+      <circle cx="120" cy="120" r="104" fill="none" stroke="var(--pk2)" stroke-width="16"/>
+      <circle id="arc" cx="120" cy="120" r="104" fill="none" stroke="var(--pk)" stroke-width="16" stroke-linecap="round" stroke-dasharray="653.5" stroke-dashoffset="0"/>
+    </svg>
+    <div class="time" id="time">25:00</div>
+  </div>
+  <div class="row">
+    <button class="main" id="go">ابدأي ▶</button>
+    <button id="rst">من الأول ↺</button>
+    <button id="bBtn">🤖 كلمي المساعدة</button>
+  </div>
+  <div class="row"><label>دقايق المذاكرة <input type="number" id="mins" min="1" max="120" value="25" style="width:90px"></label></div>
+  <div id="moaz">📞 كلمي معاذ شوية 💕<br><small>👀 وبصّي بعيد 20 ثانية لراحة عينيكي</small></div>
+  <p class="msg" id="msg">يلا نبدأ يا بطلة! 💪</p>
+  <p class="stat" id="stat">جلسات النهاردة: 0</p>
+</section>
+
+<section class="card">
+  <b>⏰ المنبه</b>
+  <div class="row"><input type="time" id="at" value="07:00"><button class="main" id="setA">اضبطي المنبه</button></div>
+  <p class="stat" id="aInfo">مفيش منبه مضبوط. سيبي الصفحة مفتوحة والصوت شغال.</p>
+  <div class="row"><button id="tst">🔊 جرّبي الصوت</button></div><p class="stat" id="snd"></p>
+</section>
+
+<section class="card">
+  <b>📘 كلمة اليوم</b>
+  <p class="de" id="word"></p>
+  <p class="stat" id="mean"></p>
+</section>
+</div>
+<section class="card" id="vP" style="display:none"><b>🗣️ جمل ألمانية للمقابلات والتعارف</b><p class="stat">دوسي 🔊 واسمعي النطق وكرري وراها بصوت عالي</p><div id="pl"></div></section>
+</main>
+
+<div id="bud"><div class="bx"><div class="bh"><span>🤖 مساعدة بسنت الصغيرة</span><button id="bClose">✕</button></div><div id="chat"></div><div id="opts" class="row"></div></div></div>
+<div id="ring"><h2>اصحي يا حلوفة! 🐷</h2><p>يلا عشان الألماني مستنيكي</p><button id="stopA">صحيت خلاص</button></div>
+
+<script>
+const $=id=>document.getElementById(id);
+async function nativeAlarm(hm){try{const L=window.Capacitor&&Capacitor.Plugins&&Capacitor.Plugins.LocalNotifications;if(!L)return;await L.requestPermissions();const [h,m]=hm.split(":").map(Number);const at=new Date();at.setHours(h,m,0,0);if(at<=new Date())at.setDate(at.getDate()+1);await L.cancel({notifications:[{id:1}]});await L.schedule({notifications:[{id:1,title:"اصحي يا حلوفة 🐷",body:"يلا يا بسنت الألماني مستنيكي",schedule:{at,allowWhileIdle:true}}]})}catch(e){}}
+
+const C=653.5;
+const cheer=["يلا يا بطلة، شدّي حيلك! 💪","كل كلمة بتتعلميها بتقربك من حلمك ✨","إنتي قدها وقدود يا بسنت 🌸","شوية كمان وتخلصي، متقفيش!","Du schaffst das! يعني إنتي هتعمليها 🇩🇪","فخورين بيكي، كمّلي! 🎉","الألماني مش صعب، إنتي اللي ذكية 😎","ركزي دقايق وبعدين ترتاحي 🍫"];
+const done=["برافو يا بسنت! خلصتي جلسة 🎉 خدي راحة","جامدة جدًا! Sehr gut! 👏","إنتي نجمة! ارتاحي شوية ☕"];
+const words=[["Danke","شكرًا"],["Guten Morgen","صباح الخير"],["Ich lerne Deutsch","أنا باتعلم ألماني"],["Wie geht’s?","عاملة إيه؟"],["Bitte","من فضلك / العفو"],["Ich liebe dich","بحبك"],["Das Buch","الكتاب"],["Viel Erfolg!","بالتوفيق!"],["Ich verstehe","أنا فاهمة"],["Bis morgen","أشوفك بكرة"]];
+let mode="study",total=25*60,left=total,timer=null,sessions=0,alarm=null,ringInt=null,ctx=null;
+const today=new Date().toDateString();
+try{const s=JSON.parse(localStorage.getItem("bsn")||"{}");if(s.d===today)sessions=s.n||0}catch(e){}
+function save(){try{localStorage.setItem("bsn",JSON.stringify({d:today,n:sessions}))}catch(e){}}
+function draw(){const m=Math.floor(left/60),s=left%60;$("time").textContent=String(m).padStart(2,"0")+":"+String(s).padStart(2,"0");$("arc").style.strokeDashoffset=C*(1-left/total);$("stat").textContent="جلسات النهاردة: "+sessions;document.title=$("time").textContent+" • بسنت"}
+function setMode(m){mode=m;stop();total=left=(m==="study"?(+$("mins").value||25):5)*60;$("tStudy").classList.toggle("on",m==="study");$("tBreak").classList.toggle("on",m!=="study");$("moaz").style.display=m==="study"?"none":"block";$("msg").textContent=m==="study"?"يلا نذاكر يا بطلة! 📚":"برافو عليكي! خدي راحة وكلمي معاذ شوية 📞💕";draw()}
+function stop(){clearInterval(timer);timer=null;$("go").textContent="ابدأي ▶"}
+function audio(){try{ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();if(ctx.state==="suspended")ctx.resume()}catch(e){}}
+function wav(f,d){const sr=22050,n=Math.floor(sr*d),b=new ArrayBuffer(44+n*2),v=new DataView(b);const w=(o,s)=>[...s].forEach((c,i)=>v.setUint8(o+i,c.charCodeAt(0)));w(0,"RIFF");v.setUint32(4,36+n*2,true);w(8,"WAVEfmt ");v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,sr,true);v.setUint32(28,sr*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);w(36,"data");v.setUint32(40,n*2,true);for(let i=0;i<n;i++){const e=Math.min(1,i/400,(n-i)/400);v.setInt16(44+i*2,Math.sin(2*Math.PI*f*i/sr)*e*20000,true)}let s="";new Uint8Array(b).forEach(x=>s+=String.fromCharCode(x));return "data:audio/wav;base64,"+btoa(s)}
+const wc={};
+function beep(f=880,d=.25){let ok=false;try{audio();if(ctx&&ctx.state==="running"){const o=ctx.createOscillator(),g=ctx.createGain();o.frequency.value=f;o.connect(g);g.connect(ctx.destination);g.gain.value=.5;o.start();o.stop(ctx.currentTime+d);ok=true}}catch(e){}
+ if(!ok){try{const k=f+"_"+d;wc[k]=wc[k]||wav(f,d);const a=new Audio(wc[k]);a.volume=1;a.play().catch(()=>{})}catch(e){}}}
+function speak(t,lang,rate){try{const s=window.speechSynthesis;if(!s)return false;const v=s.getVoices().find(v=>v.lang&&v.lang.replace("_","-").toLowerCase().startsWith(lang.slice(0,2)));s.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=v?v.lang:lang;if(v)u.voice=v;u.rate=rate;u.volume=1;setTimeout(()=>{try{s.resume();s.speak(u)}catch(e){}},150);return !!v}catch(e){return false}}
+function say(t){return speak(t,"ar-EG",.95)}
+$("go").onclick=()=>{audio();if(timer){stop();return}
+  if(!greeted&&mode==="study"){openBuddy();return}
+  $("go").textContent="وقف ⏸";$("msg").textContent=cheer[Math.floor(Math.random()*cheer.length)];
+  timer=setInterval(()=>{left--;if(left%300===0&&left>0&&mode==="study")$("msg").textContent=cheer[Math.floor(Math.random()*cheer.length)];
+    if(left<=0){stop();left=0;draw();beep(660,.2);setTimeout(()=>beep(990,.4),250);
+      if(mode==="study"){sessions++;save();confetti();const t=done[Math.floor(Math.random()*done.length)];$("msg").textContent=t;say("برافو يا بسنت، خلصتي الجلسة");setMode("break")}
+      else{$("msg").textContent="خلصت الراحة، يلا نذاكر! 📚";say("يلا يا بسنت نذاكر");setMode("study")}return}
+    draw()},1000)};
+$("rst").onclick=()=>setMode(mode);
+$("tStudy").onclick=()=>setMode("study");$("tBreak").onclick=()=>setMode("break");
+$("mins").onchange=()=>{if(mode==="study")setMode("study")};
+$("setA").onclick=()=>{audio();say("تمام");alarm=$("at").value;nativeAlarm(alarm);try{navigator.wakeLock&&navigator.wakeLock.request("screen").catch(()=>{})}catch(e){}$("aInfo").textContent="المنبه مضبوط على "+alarm+" ✅ سيبي الصفحة مفتوحة والصوت شغال."};
+setInterval(()=>{if(!alarm)return;const n=new Date(),hm=String(n.getHours()).padStart(2,"0")+":"+String(n.getMinutes()).padStart(2,"0");if(hm===alarm){alarm=null;$("aInfo").textContent="مفيش منبه مضبوط.";ring()}},1000);
+function ring(){$("ring").style.display="flex";const go=()=>{beep(880,.3);setTimeout(()=>beep(1175,.3),350);say("اصحي يا حلوفة");try{navigator.vibrate&&navigator.vibrate([400,200,400])}catch(e){}};go();ringInt=setInterval(go,4000)}
+$("stopA").onclick=()=>{clearInterval(ringInt);try{speechSynthesis.cancel()}catch(e){}$("ring").style.display="none"};
+const w=words[new Date().getDate()%words.length];$("word").textContent=w[0];$("mean").textContent=w[1];
+const P=[["Guten Tag","جوتن تاج","مساء/يوم الخير"],["Wie geht’s dir?","في جيتس دير","عاملة إيه؟ (عادي)"],["Wie geht es Ihnen?","في جيت إس إينن","كيف الحال؟ (رسمي في المقابلات)"],["Mir geht’s gut, danke","مير جيتس جوت، دانكه","أنا بخير شكرًا"],["Freut mich!","فروت ميش","تشرفنا"],["Ich heiße Basant","إش هايسه بسنت","اسمي بسنت"],["Ich komme aus Ägypten","إش كومه أوس إيجيبتن","أنا من مصر"],["Ich lerne Deutsch","إش لرنه دويتش","أنا بتعلم ألماني"],["Können Sie das bitte wiederholen?","كونن زي داس بيته فيدرهولن","ممكن تعيد من فضلك؟"],["Vielen Dank für die Einladung","فيلن دانك فير دي آينلادونج","شكرًا على الدعوة"],["Ich habe Erfahrung in…","إش هابه إرفارونج إن","عندي خبرة في…"],["Auf Wiedersehen","أوف فيدرزين","مع السلامة"]];
+let greeted=false;
+function sayDe(t){return speak(t,"de-DE",.8)}
+P.forEach(p=>{const d=document.createElement("div");d.className="ph";d.innerHTML="<div><span class='g'></span><small></small></div><button>🔊</button>";d.querySelector(".g").textContent=p[0];d.querySelector("small").textContent=p[1]+" ← "+p[2];d.querySelector("button").onclick=()=>sayDe(p[0]);$("pl").appendChild(d)});
+function bub(t,cls,fn){const d=document.createElement("div");d.className="b "+cls;d.textContent=t;if(fn)d.onclick=fn;$("chat").appendChild(d);$("chat").scrollTop=1e9}
+function opts(list,cb){const o=$("opts");o.innerHTML="";list.forEach((t,i)=>{const b=document.createElement("button");b.textContent=t;b.onclick=()=>{o.innerHTML="";bub(t,"me");cb(i)};o.appendChild(b)})}
+function openBuddy(){audio();$("bud").style.display="flex";$("chat").innerHTML="";$("opts").innerHTML="";const q="إزيك يا بسنت؟ عاملة إيه النهاردة؟ 🌸";bub(q,"ai");say("إزيك يا بسنت؟ عاملة إيه النهاردة؟");
+ opts(["تمام الحمد لله 😄","تعبانة شوية 😴","متحمسة 🔥"],i=>{bub(["حلو أوي! الطاقة دي هتخلينا نخلص كتير 💪","معلش يا قمر، جلسة صغيرة وبعدها راحة وتكلمي معاذ 💕","ده الشغل! يلا بينا 🔥"][i],"ai");
+  setTimeout(()=>{bub("وتقدمك في الألماني عامل إيه؟ 🇩🇪","ai");opts(["لسه بادية 🌱","متوسطة 🌿","كويسة 🌳"],l=>{
+   bub("تمام! دول جمل تسخين، دوسي على كل جملة تسمعيها:","ai");
+   [[0,1,3],[4,5,6],[2,8,9]][l].forEach(k=>bub(P[k][0]+"  🔊  ("+P[k][1]+") = "+P[k][2],"ai de",()=>sayDe(P[k][0])));
+   sayDe(P[[0,4,2][l]][0]);
+   setTimeout(()=>opts(["يلا نذاكر 🚀"],()=>{greeted=true;closeBuddy();$("go").click()}),600)})},500)})}
+function closeBuddy(){$("bud").style.display="none";try{speechSynthesis.cancel()}catch(e){}}
+$("bClose").onclick=closeBuddy;$("bBtn").onclick=openBuddy;
+function fly(e,n,dur){for(let i=0;i<n;i++){const s=document.createElement("span");s.className="f";s.textContent=e[Math.floor(Math.random()*e.length)];s.style.left=Math.random()*100+"%";s.style.fontSize=14+Math.random()*22+"px";s.style.animationDuration=dur*(.6+Math.random()*.8)+"s";$("fl").appendChild(s);setTimeout(()=>s.remove(),dur*1600)}}
+function confetti(){fly(["🎉","✨","💖","🌸","🇩🇪"],30,3)}
+fly(["🌸","💗","✨","📚","🇩🇪"],12,14);setInterval(()=>fly(["🌸","💗","✨","📚","🇩🇪"],2,14),4000);
+try{speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>speechSynthesis.getVoices()}catch(e){}
+document.addEventListener("pointerdown",audio,{once:true});
+function nav(p){$("vS").style.display=p?"none":"block";$("vP").style.display=p?"block":"none";$("nS").classList.toggle("on",!p);$("nP").classList.toggle("on",p);window.scrollTo(0,0)}
+$("nS").onclick=()=>nav(false);$("nP").onclick=()=>nav(true);
+$("tst").onclick=()=>{audio();beep(880,.3);setTimeout(()=>beep(1175,.3),350);const a=say("اصحي يا حلوفة");let de=false;try{de=speechSynthesis.getVoices().some(v=>v.lang.toLowerCase().startsWith("de"))}catch(e){}
+ $("snd").textContent="النغمة: اتشغلت ✅ | صوت عربي: "+(a?"موجود ✅":"مش موجود في جهازك فهتسمعي النغمة بس ⚠️")+" | صوت ألماني: "+(de?"موجود ✅":"مش موجود ⚠️")+". لو مسمعتيش حاجة: ارفعي الصوت وشيلي وضع الصامت."};
+draw();
+</script>
+</body>
+</html>
